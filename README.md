@@ -4,6 +4,9 @@ This repository showcases a complete manual QA testing workflow, demonstrating h
 
 It includes a practical example of identifying a business rule defect in an Orders API, where incorrect shipping fee calculation was detected through API response analysis and database validation.
 
+
+> **Note:** All scenarios, systems and data in this repository are fictional, based on real testing experience.
+
 ---
 
 ## Featured Scenario — Orders API (TS-004)
