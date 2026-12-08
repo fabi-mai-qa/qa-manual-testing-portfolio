@@ -1,6 +1,6 @@
 # QA Manual Testing Portfolio
 
-This repository showcases a complete manual QA testing workflow, demonstrating how test strategy, test design, API validation, and defect analysis are applied in a real-world scenario.
+This repository showcases a complete manual QA testing workflow, demonstrating how test strategy, test design, API validation, and defect analysis are applied in a realistic scenario.
 
 It includes a practical example of identifying a business rule defect in an Orders API, where incorrect shipping fee calculation was detected through API response analysis and database validation.
 
